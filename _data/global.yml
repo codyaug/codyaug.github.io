@@ -1,14 +1,14 @@
 # Site Settings
 title: "Cody Augustin."
-description: "As a data-driven analyst from New York, I bring expertise in uncovering valuable insights from data through the effective use of various tools and techniques."
+description: "As a data-driven analyst, I bring expertise in uncovering valuable insights from data through the effective use of various tools and techniques."
 url: 'http://actsecure.github.io/phantom/' # the base hostname & protocol for your site
 nav: "true"
 footer_text: '© 2023 Cody Augustin'
-linkedin: 'cody-augustin'
+linkedin: ''
 github: 'codyaug'
 
 
 # Admin Settings
 admin_name: 'Cody Augustin'
-admin_email: 'augustincody@yahoo.com'
-google_analytics: "3G-L22CTMEKM5" # Update with your own tracking ID
+admin_email: ''
+google_analytics: ''
